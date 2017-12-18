@@ -84,3 +84,10 @@
 1. Test `Custom goals ...`, `Generate project from Maven Archetype` and `Effective POM`.
 1. Verify: 
     1. Commands can be successfully executed in above tasks.
+
+# Non-in-PATH maven executable Support
+1. Open `User Settings`.
+1. Change value of `maven.executable.path` according to the maven executable absolute path.
+1. Test `Custom goals ...`, `Generate project from Maven Archetype` and `Effective POM`.
+1. Verify: 
+    1. Commands can be successfully executed in above tasks.
