@@ -76,3 +76,11 @@
 1. Open both above projects in the same VSCode windows under workspace features
 1. Verify: 
     1. Projects are listed properly, grouped by root folder.
+
+# Cross-platform Support
+1. Open `User Settings`.
+1. Check supported platforms and terminals in [README](https://github.com/Eskibear/vscode-maven/blob/develop/README.md)
+1. Change value of `terminal.integrated.shell.windows/linux/osx` according to the targeted system and terminal.
+1. Test `Custom goals ...`, `Generate project from Maven Archetype` and `Effective POM`.
+1. Verify: 
+    1. Commands can be successfully executed in above tasks.
