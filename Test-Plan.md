@@ -71,7 +71,7 @@
     1. The `archetypes.json` file located in `$HOME/.vscode/extensions/eskibear.vscode-maven-<version>/resources` is updated.
 
 # Multi-root Workspace Support
-1. Clone code from https://github.com/spring-projects/spring-petclinic.git
+1. Clone code from https://github.com/spring-projects/spring-hadoop-samples.git
 1. Clone code https://github.com/Microsoft/todo-app-java-on-azure.git
 1. Open both above projects in the same VSCode windows under workspace features
 1. Verify: 
