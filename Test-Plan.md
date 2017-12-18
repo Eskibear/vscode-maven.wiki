@@ -1,4 +1,4 @@
-## Maven Project Explorer View
+# Maven Project Explorer View
 ### Basic view
 1. Clone code from https://github.com/Microsoft/todo-app-java-on-azure.git
 1. Open the cloned project.
@@ -47,3 +47,32 @@
     1. It should open a txt file contains a list of command history.
     1. By removing any line of command, and save the file, the corresponding command entry is removed from dropdown list of `Custom goals ...`.
 
+# Maven Archetypes
+### Generate project from maven archetypes
+1. Right-click a target folder in file explorer view.
+1. Click `Generate from Maven Archetype`.
+1. Select the target folder in the popup dialog.
+1. Verify:
+    1. It should show a dropdown list of popular maven archetypes.
+    1. The first item is `More ...`.
+
+1. Select one of the listed archetype.
+1. Verify: 
+    1. It opens an integrated terminal, and navigates to the target folder you previously selected.
+    1. It issues the corresponding maven command (archetype:generate) with correct parameters.
+    1. You can interactively continue to fill in missing params in the terminal to complete the task.
+
+### Update
+1. Open command palatte
+1. Find and select `Maven: Update Maven Archetype Catalog`.
+1. Verify: 
+    1. It shows `updating archetype catalog ...` in progress bar during updating.
+    1. Once the operation is over, progress bar is cleaned.
+    1. The `archetypes.json` file located in `$HOME/.vscode/extensions/eskibear.vscode-maven-<version>/resources` is updated.
+
+# Multi-root Workspace Support
+1. Clone code from https://github.com/spring-projects/spring-petclinic.git
+1. Clone code https://github.com/Microsoft/todo-app-java-on-azure.git
+1. Open both above projects in the same VSCode windows under workspace features
+1. Verify: 
+    1. Projects are listed properly, grouped by root folder.
