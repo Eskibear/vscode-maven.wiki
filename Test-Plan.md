@@ -93,3 +93,8 @@
 1. Test `Custom goals ...`, `Generate project from Maven Archetype` and `Effective POM`.
 1. Verify: 
     1. Commands can be successfully executed in above tasks.
+
+# For Telemetry 
+1. After above tests, verify corresponding entries in Application Insight portal (vscode maven telemetry test).
+2. Add setting `maven.enableStatistics: false`.
+3. Execute same command again, it should not send usage data to Application Insight.
