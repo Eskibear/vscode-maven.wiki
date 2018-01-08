@@ -85,9 +85,11 @@
 1. Verify: 
     1. Commands can be successfully executed in above tasks.
 
-# Non-in-PATH maven executable Support
+# Non-in-PATH maven executable Support (including maven wrapper)
 1. Open `User Settings`.
 1. Change value of `maven.executable.path` according to the maven executable absolute path.
+    * For maven executables, use path of `mvn` / `mvn.cmd`
+    * For maven wrapper, use path of `mvnw` / `mvnw.cmd`
 1. Test `Custom goals ...`, `Generate project from Maven Archetype` and `Effective POM`.
 1. Verify: 
     1. Commands can be successfully executed in above tasks.
